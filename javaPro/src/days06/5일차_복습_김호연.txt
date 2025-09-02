@@ -1,0 +1,188 @@
+1.아래 실행 결과를 보고 코딩하세요.
+	실행결과)
+   01 - 헬로우 월드  
+   02 - 헬로우 월드  
+   03 - 헬로우 월드  
+   04 - 헬로우 월드  
+   05 - 헬로우 월드  
+   06 - 헬로우 월드  
+   07 - 헬로우 월드  
+   08 - 헬로우 월드  
+   09 - 헬로우 월드  
+   10 - 헬로우 월드
+   
+   public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		for (int i = 1; i <= 10; i++) {
+			System.out.printf("%02d - 헬로우 월드\n",i);
+		}
+	}
+   
+2.    
+ 1) 1~10까지의 홀수의 합을 출력하는 코딩을 하세요 ( for문 사용 )  
+  
+ public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int sum=0;
+		for (int i = 1; i <= 10; i+=2) {
+			System.out.printf("%d+",i);
+			sum+=i;
+		}
+		System.out.printf("\b=%d",sum);
+	}
+	
+	//실행결과 1+3+5+7+9+=25
+	
+	
+ 2) 1~10까지의 짝수의 합을 출력하는 코딩을 하세요 ( while문 사용 ) 
+ 
+ public static void main(String[] args) {
+		int i=1,sum=0;
+
+		while (i<=10) {
+			if (i%2==0) {
+				System.out.printf("%d+",i);
+				sum+=i;
+			}
+			i++;
+		}
+		System.out.printf("\b=%d",sum);
+	}
+	
+	//실행결과 2+4+6+8+10+=30
+	
+ 3) 국어점수를 입력받아서 수우미양가 출력( if문 사용 )   
+ 
+ public static void main(String[] args) {
+		
+		int kor=0;
+		char grade='가';
+		@SuppressWarnings("resource")
+		Scanner scanner =new Scanner(System.in);
+		
+		System.out.print("국어점수 입력 : ");
+		if (!scanner.hasNextInt()) {
+			System.out.println("정수를 입력해주세요");
+			return ;
+		}
+		
+		kor=scanner.nextInt();
+		
+		if (0<=kor&&kor<=100) {
+			if (90<=kor) 
+				grade='수';
+			else if(80<=kor)
+				grade='우';
+			else if(70<=kor)
+				grade='미';
+			else if(60<=kor)
+				grade='양';
+			else
+				grade='가';
+			
+			System.out.printf("%d점은 '%c'입니다",kor,grade);
+				
+		}else {
+			System.out.println("0~100까지의 점수를 입력해주세요");
+		}
+		
+		
+	}
+	
+	//실행결과   국어점수 입력 : 67
+			   67점은 '양'입니다  
+			   
+			   
+ 4) 국어점수를 입력받아서 수우미양가 출력( switch문 사용 )    
+
+public static void main(String[] args) {
+		
+		int kor=0;
+		char grade='가';
+		@SuppressWarnings("resource")
+		Scanner scanner =new Scanner(System.in);
+		
+		System.out.print("국어점수 입력 : ");
+		
+		
+		switch (!scanner.hasNextInt()?1:0) {
+		case 1:
+			System.out.println("정수를 입력해주세요");
+			return ;
+
+		default:
+			break;
+		}
+		
+		kor=scanner.nextInt();
+		
+		switch (0<=kor&&kor<=100?1:0) {
+		case 1:
+			switch (kor/10) {
+			case 10:
+			case 9:
+				grade='수';
+				break;
+			case 8:
+				grade='우';
+				break;
+			case 7:
+				grade='미';
+				break;
+			case 6:
+				grade='양';
+				break;
+
+			default:
+				grade='가';
+				break;
+			}
+			System.out.printf("%d점은 '%c'입니다",kor,grade);
+			break;
+
+		default:
+			System.out.println("0~100까지의 점수를 입력해주세요");
+			break;
+		}
+		
+		
+	}
+
+//실행결과 국어점수 입력 : 66
+         66점은 '양'입니다
+
+
+
+
+3. 0~100 사이의 임의의 정수를 출력하는 코딩
+ 1) Math.random() 사용
+ public static void main(String[] args) {
+		
+		System.out.println((int)(Math.random()*100)+1);
+		
+	}
+ 2) Random 클래스 사용 
+ public static void main(String[] args) {
+		Random rnd = new Random();
+		
+		System.out.println(rnd.nextInt(100)+1);
+		
+		
+	}
+6. 로또번호를 6개 출력하는 코딩.  
+
+//6번은 시간이 부족해 완성하지 못했습니다
+public static void main(String[] args) {
+
+		int[] num = new int[6];
+		int randomNum=0;
+
+		for (int i = 0; i < num.length; i++) {
+			randomNum=(int)((Math.random()*45)+1);
+			num[i]=randomNum;
+
+			while (condition) {
+
+			}
+		}
+	}
